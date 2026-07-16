@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>chen dau so chan</title>
+</head>
+<body>
+<h2>chen dau so chan</h2>
+<script>
+    const str ="2136416546580";
+    const arr =str.split('');
+    const relsult =[arr[0]];
+    for (let i=0;i<=arr.length-1;i++){
+        if (arr[i]%2===0&&arr[i+1]%2===0){
+            relsult.push("_",arr[i+1]);
+        }else {
+            relsult.push(arr[i+1]);
+        }
+    }
+    console.log(relsult.join(' '))
+</script>
+
+</body>
+</html>
